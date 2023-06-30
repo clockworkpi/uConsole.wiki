@@ -2,7 +2,7 @@
 
 ## First we need to power on the 4G extension
 
-### cm4 
+### CM4 
 
 run `enable_4g_cm4.sh` or `uconsole-4g-cm enable`, depends on the version of your os image, both can do the same job
 
