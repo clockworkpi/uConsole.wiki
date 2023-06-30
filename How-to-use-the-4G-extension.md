@@ -20,7 +20,10 @@ and if unpack your back shell , you will see a green LED light is flashing on 4G
 
 run `enable_4g.sh` or `uconsole-4g enable` depends on the version of your os image, both can do the same job
 
-wait for couple seconds ,then use `mmcli -L` to see if there is a modem like
+Please wait for it to complete, which may take about 20 seconds. Please be patient and try not press ctrl+c.  
+
+then use `mmcli -L` to see if there is a modem like 
+
 ```
 /org/freedesktop/ModemManager1/Modem/0 [QUALCOMM INCORPORATED] SIMCOM_SIM7600G-H
 ```
