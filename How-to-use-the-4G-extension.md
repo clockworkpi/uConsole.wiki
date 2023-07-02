@@ -48,7 +48,7 @@ blacklist cdc_wdm
 EOF'
 ```
 
-`ttyUSB2` is what we want,but **cdc-wdm0** is still worth to try if you know it well 
+`ttyUSB2` is what we want,but **cdc-wdm0** is still worth to try if you knew it well 
  
 ### Create 4g net connection and bring it up
 
