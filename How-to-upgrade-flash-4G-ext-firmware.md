@@ -41,7 +41,7 @@ then you can try to upgrade firmware to give a shot for **usb0** way of connecti
 
 Download whole package from 
 
-https://mega.nz/file/pV03DBhB#8JNawkak3q9EZfeHI5568hElNk2reExvDFvdKytr88A
+https://github.com/clockworkpi/uConsole/raw/master/Bin/4G/LE20B04SIM7600G22_cpi_arm64.tar.gz
 
 and uncompress it of course
 
