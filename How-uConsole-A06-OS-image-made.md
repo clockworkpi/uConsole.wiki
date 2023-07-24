@@ -8,7 +8,7 @@ Just need to update a new kernel for uconsole LCD screen
 
 https://github.com/clockworkpi/uConsole/tree/master/Code/patch/a06/20230630
 
-Combine linux-dtb-current-rockchip64_23.02.0-trunk_arm64.deb and linux-image-current-rockchip64_23.02.0-trunk_arm64.deb
+Combine linux-dtb-current-rockchip64_23.02.0-trunk_arm64.deb and linux-image-current-rockchip64_23.02.0-trunk_arm64.deb to a new deb file
 
 One of the more complicated tasks is merging preinst, postinst, postrm, and prerm files.
 
