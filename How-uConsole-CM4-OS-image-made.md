@@ -20,7 +20,7 @@ sudo losetup --show -f -P  DevTerm_CM4_v0.1a_64bit.img #assume loop0
 sudo mount /dev/loop0p2 /mnt/p1
 sudo mount /dev/loop0p1 /mnt/p1/boot
 
-cd /mnt/p2
+cd /mnt/p1
 sudo mount --bind /dev dev/
 sudo mount --bind /sys sys/
 sudo mount --bind /proc proc/
