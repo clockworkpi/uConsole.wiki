@@ -81,5 +81,6 @@ sudo umount /mnt/p1/boot
 sudo umount /mnt/p1
 sudo losetup -D /dev/loop0
 ```
+All uconsole image can be found at : https://github.com/clockworkpi/uConsole/tree/master/images
 
 That'it , happy hacking 
