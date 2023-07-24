@@ -36,7 +36,7 @@ sudo apt update
 #update kernel
 sudo apt install -y uconsole_kernel_cm4-rpi 
 #install additional games/emulators
-sudo apt install -y devterm-tic80-cpi uconsole-love2d retroarch dosbox  devterm-cavestory-cpi-cm4  uconsole-liko12 uconsole-lowresnx uconsole-dosbox-staging pppoe
+sudo apt install -y devterm-tic80-cpi uconsole-love2d retroarch dosbox  devterm-cavestory-cpi-cm4  uconsole-liko12 uconsole-lowresnx uconsole-dosbox-staging pppoe uconsole_4g_utils-cm4
 
 #for 4G extension
 sudo bash -c 'cat << EOF > /etc/modprobe.d/blacklist-qmi.conf
