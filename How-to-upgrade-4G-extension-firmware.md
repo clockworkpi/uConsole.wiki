@@ -187,7 +187,9 @@ even if you switch id from 9011 to 9001 ,mmcli may still not able to see the 4G 
 
 Therefore, there are risks involved in flashing the 4g ext, and it is necessary for you to have a certain understanding of these background information. During the testing process, it is also not possible for me to test whether all SIM cards worldwide can easily connect to the internet through **usb0**.
 
-for config  Access Point Name (APN)   
+# Access Point Name (APN)   
+Generally, **usb0** will automatically connect, but for configuring the Access Point Name (APN), 
+see: 
 https://techship.com/faq/how-to-automated-connection-establishment-with-sim7600-series-modules-when-using-rndis-usb-mode/
 
 
