@@ -183,7 +183,7 @@ PING 8.8.8.8 (8.8.8.8) from ***.***.***.** usb0: 56(84) bytes of data.
 The above-mentioned flashing operation requires your familiarity with Linux and firmware flashing. Please do not attempt it without sufficient experience, as we will not be held responsible for any consequences. Thank you for your understanding.
 
 once you flashed the new firmware, there is no going back
-even if you switch id from 9011 to 9001 ,mmcli may still not able to see the 4G modem any more
+even if you switch id from 9011 to 9001 ,mmcli may  not able to see the 4G modem any more.
 
 Therefore, there are risks involved in flashing the 4g ext, and it is necessary for you to have a certain understanding of these background information. During the testing process, it is also not possible for me to test whether all SIM cards worldwide can easily connect to the internet through **usb0**.
 
