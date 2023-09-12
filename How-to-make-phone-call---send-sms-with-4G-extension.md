@@ -75,3 +75,4 @@ echo -e "Hello this is SMS message from shell\x1A" | sudo socat - /dev/ttyUSB3,c
 sleep 1
 echo -en "ATE0\r\n" | sudo socat - /dev/ttyUSB3,crnl
 ```
+replace **123456** with your really target phone number
