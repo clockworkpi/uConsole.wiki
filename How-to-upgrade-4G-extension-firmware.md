@@ -1,6 +1,6 @@
 # Purpose
 
-A more convenient way to use 4G ext in uConsole,no setup, no nmcli ,just insert 4G card and power on 4G ext, that's it
+A more convenient way to use 4G ext on the uConsole,no setup, no nmcli ,just insert 4G card and power on 4G ext, that's it
 
 # Power On 4G ext
 
