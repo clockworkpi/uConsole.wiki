@@ -1,4 +1,4 @@
-4G extension in uConsole is power down by default
+4G extension on the uConsole is power down by default
 
 ## First we need to power on the 4G extension
 
