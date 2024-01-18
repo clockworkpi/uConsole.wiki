@@ -1,8 +1,8 @@
 Based on 4d990ec702d0b6383f6e43bbeb3e3274 http://dl.clockworkpi.com/DevTerm_CM4_v0.1a_64bit.img.bz2
 
-Since uconsole and devterm are using the same main board 
+Since the uConsole and devterm are using the same main board 
 
-Just need to update a new kernel for uconsole LCD screen
+Just need to update a new kernel for the uConsole LCD screen
 
 ## Kernel
 
@@ -102,6 +102,6 @@ sudo umount /mnt/p1/boot
 sudo umount /mnt/p1
 sudo losetup -D /dev/loop0
 ```
-All uconsole image can be found at : https://github.com/clockworkpi/uConsole/tree/master/images
+All the uConsole image can be found at : https://github.com/clockworkpi/uConsole/tree/master/images
 
-That'it , happy hacking 
+That's it , happy hacking 
