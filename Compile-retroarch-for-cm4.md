@@ -67,3 +67,6 @@ sudo apt install -y retroarch-cpi-cm4
 Current retroarch
 Version: 1.17.0 (Git 076d3cc91f)
 
+# RetroArch CM4 64bit core download location
+
+https://github.com/christianhaitian/retroarch-cores
