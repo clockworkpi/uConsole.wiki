@@ -218,3 +218,18 @@ echo -en  "AT+CSQ\r\n" |sudo socat - /dev/ttyUSB2,crnl
 OK
 ```
 
+* get imei 
+```
+echo -en  "AT+CGSN\r\n" |sudo socat - /dev/ttyUSB2,crnl
+
+86263605126xxxx
+
+OK
+```
+```
+echo -en  "AT+CIMI\r\n" |sudo socat - /dev/ttyUSB2,crn
+46001341620xxxx
+
+OK
+```
+
