@@ -227,7 +227,7 @@ echo -en  "AT+CGSN\r\n" |sudo socat - /dev/ttyUSB2,crnl
 OK
 ```
 ```
-echo -en  "AT+CIMI\r\n" |sudo socat - /dev/ttyUSB2,crn
+echo -en  "AT+CIMI\r\n" |sudo socat - /dev/ttyUSB2,crnl
 46001341620xxxx
 
 OK
