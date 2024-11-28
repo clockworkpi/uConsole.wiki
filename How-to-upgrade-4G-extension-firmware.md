@@ -1,3 +1,11 @@
+# Precautions
+The following-mentioned flashing operation requires your familiarity with Linux and firmware flashing. Please do not attempt it without sufficient experience, as we will not be held responsible for any consequences. Thank you for your understanding.
+
+once you flashed the new firmware, there is no going back
+even if you switch id from 9011 to 9001 ,mmcli may  not able to see the 4G modem any more.
+
+Therefore, there are risks involved in flashing the 4g ext, and it is necessary for you to have a certain understanding of these background information. During the testing process, it is also not possible for me to test whether all SIM cards worldwide can easily connect to the internet through **usb0**.
+
 # Purpose
 
 A more convenient way to use 4G ext on the uConsole,no setup, no nmcli ,just insert 4G card and power on 4G ext, that's it
@@ -178,14 +186,6 @@ PING 8.8.8.8 (8.8.8.8) from ***.***.***.** usb0: 56(84) bytes of data.
 64 bytes from 8.8.8.8: icmp_seq=3 ttl=109 time=84.3 ms
 64 bytes from 8.8.8.8: icmp_seq=4 ttl=109 time=89.0 ms
 ```
-
-# Precautions
-The above-mentioned flashing operation requires your familiarity with Linux and firmware flashing. Please do not attempt it without sufficient experience, as we will not be held responsible for any consequences. Thank you for your understanding.
-
-once you flashed the new firmware, there is no going back
-even if you switch id from 9011 to 9001 ,mmcli may  not able to see the 4G modem any more.
-
-Therefore, there are risks involved in flashing the 4g ext, and it is necessary for you to have a certain understanding of these background information. During the testing process, it is also not possible for me to test whether all SIM cards worldwide can easily connect to the internet through **usb0**.
 
 # Access Point Name (APN)   
 Generally, **usb0** will automatically connect, but for configuring the Access Point Name (APN), 
