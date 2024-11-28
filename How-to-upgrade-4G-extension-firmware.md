@@ -1,8 +1,8 @@
 # Precautions
 The following-mentioned flashing operation requires your familiarity with Linux and firmware flashing.   
-**Please do not attempt it without sufficient experience!**  
-**Please do not attempt it without sufficient experience!**  
-**Please do not attempt it without sufficient experience!**  
+**Please do not attempt to try it without sufficient experience!**  
+**Please do not attempt to try it without sufficient experience!**  
+**Please do not attempt to try it without sufficient experience!**  
 
 as we will not be held responsible for any consequences. Thank you for your understanding.
 
